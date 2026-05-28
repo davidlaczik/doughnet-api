@@ -1,0 +1,6 @@
+@DoughNet.Api_HostAddress = http://localhost:5248
+
+GET {{DoughNet.Api_HostAddress}}/
+Accept: application/json
+
+###
